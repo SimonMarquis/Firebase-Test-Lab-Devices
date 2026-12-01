@@ -3077,6 +3077,25 @@
   },
   {
     "brand": "google",
+    "codename": "kodiak",
+    "form": "PHYSICAL",
+    "formFactor": "PHONE",
+    "id": "kodiak",
+    "manufacturer": "Google",
+    "name": "Pixel 11 Pro XL",
+    "screenDensity": 390,
+    "screenX": 1080,
+    "screenY": 2404,
+    "supportedAbis": [
+      "arm64-v8a"
+    ],
+    "supportedVersionIds": [
+      "37"
+    ],
+    "thumbnailUrl": "https://lh3.googleusercontent.com/IZ0QMfuBqHw-BAQr4p_mGSYbSu4tLQmE_WIpTaWOA5Vm7bjCFFhRiBPK1b3L6NCN5vAxnHXhsng"
+  },
+  {
+    "brand": "google",
     "codename": "komodo",
     "form": "PHYSICAL",
     "formFactor": "PHONE",

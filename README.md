@@ -155,6 +155,7 @@
 │ husky                            │ Google                   │ Pixel 8 Pro                                    │ PHYSICAL │ 2244 x 1008 │ 34,35                            │                        │
 │ java                             │ Motorola                 │ Motorola G20                                   │ PHYSICAL │ 1600 x 720  │ 30                               │                        │
 │ kansas                           │ Motorola                 │ moto g - 2025                                  │ PHYSICAL │ 1604 x 720  │ 35                               │                        │
+│ kodiak                           │ Google                   │ Pixel 11 Pro XL                                │ PHYSICAL │ 2404 x 1080 │ 37                               │                        │
 │ komodo                           │ Google                   │ Pixel 9 Pro XL                                 │ PHYSICAL │ 2244 x 1008 │ 34,35                            │                        │
 │ lamul                            │ Motorola                 │ moto g05                                       │ PHYSICAL │ 1604 x 720  │ 35                               │                        │
 │ lion                             │ Motorola                 │ moto g04                                       │ PHYSICAL │ 1612 x 720  │ 34                               │                        │
