@@ -14,7 +14,7 @@
 │ MediumPhone_ps16k_backcompat.arm │ Generic                  │ Medium Phone (16K page size), 6.4in/16cm (Arm) │ VIRTUAL  │ 2400 x 1080 │ 36                               │ preview=36             │
 │ MediumTablet.arm                 │ Generic                  │ Medium Tablet, 10.05in/25cm (Arm)              │ VIRTUAL  │ 2560 x 1600 │ 26,27,28,29,30,31,32,33,34,35    │                        │
 │ OP4F39L1                         │ OPPO                     │ CPH2195                                        │ PHYSICAL │ 2400 x 1080 │ 33                               │                        │
-│ OP535DL1                         │ OnePlus                  │ OnePlus Nord CE 2 Lite 5G                      │ PHYSICAL │ 2412 x 1080 │ 34                               │                        │
+│ OP535DL1                         │ OnePlus                  │ OnePlus Nord CE 2 Lite 5G                      │ PHYSICAL │ 2412 x 1080 │ 34                               │ deprecated=34          │
 │ OP5552L1                         │ OnePlus                  │ OnePlus 10T 5G                                 │ PHYSICAL │ 2412 x 1080 │ 34                               │                        │
 │ OP573DL1                         │ OPPO                     │ A79 5G                                         │ PHYSICAL │ 2400 x 1080 │ 34                               │                        │
 │ OP5759L1                         │ OPPO                     │ A38                                            │ PHYSICAL │ 1612 x 720  │ 34                               │                        │
